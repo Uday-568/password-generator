@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Password Generator & Analyzer</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container">
+  <h1>Advanced Password Generator & Analyzer</h1>
+
+  <label>Password Length (6-30):</label>
+  <input type="number" id="length" value="12" min="6" max="30">
+
+  <div class="options">
+    <label><input type="checkbox" id="upper" checked> Uppercase</label>
+    <label><input type="checkbox" id="lower" checked> Lowercase</label>
+    <label><input type="checkbox" id="numbers" checked> Numbers</label>
+    <label><input type="checkbox" id="symbols" checked> Symbols</label>
+  </div>
+
+  <button onclick="generatePassword()">Generate Password</button>
+
+  <input type="text" id="password" readonly placeholder="Your password will appear here">
+  <button onclick="copyPassword()">Copy</button>
+
+  <div class="strength">
+    <span>Password Strength: </span>
+    <span id="strength-text">-</span>
+    <div id="strength-bar"></div>
+  </div>
+
+  <h3>Character Composition</h3>
+  <canvas id="compositionChart" width="300" height="300"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

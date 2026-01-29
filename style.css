@@ -1,0 +1,8 @@
+body { font-family: Arial; background:#f4f4f4; text-align:center; }
+.container { max-width:500px; margin:50px auto; background:#fff; padding:20px; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1);}
+input[type=number], input[type=text] { width:80%; padding:10px; margin:10px 0; }
+button { padding:10px 20px; margin:5px; cursor:pointer; }
+.options { text-align:left; margin:10px 0; }
+.strength { margin-top:15px; }
+#strength-bar { height:12px; width:100%; background:#ddd; border-radius:5px; margin-top:5px; transition: width 0.3s, background 0.3s;}
+canvas { margin-top:20px; background:#f9f9f9; border-radius:10px; padding:10px;}
